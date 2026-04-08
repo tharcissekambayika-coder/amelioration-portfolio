@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+body{
+font-family: 'Roboto', Arial, sans-serif;
+margin:0;
+background:linear-gradient( to right,white, white );
+}
+
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1e1e2f;
+    padding: 15px;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
+table{
+table-layout:auto;
+border-collapse:collapse;
+width:auto;
+margin-left: auto;
+margin-right: auto;
+}
+
+table, th, td{
+border:1px solid gray;
+}
+
+th, td{
+padding:10px;
+text-align:center;
+padding:5px;
+}
+
+.liste-check{
+list-style: none;
+}
+
+.liste-check li::before{
+content: "✔ ";
+color: rgb(10, 10, 10);
+font-weight: bold;
+text-align: justify;
+}
+
+p{
+    text-align: justify;
+}
+
+form input, textarea{
+width:50%;
+padding:8px;
+margin-top:5px;
+border-collapse:collapse;
+border:1px solid rgb(10, 10, 10);
+border-radius: 5px;
+}
+
+button{
+padding:10px 20px;
+background:#1abc9c;
+border:none;
+color:white;
+margin-top:10px;
+border-radius: 5px;
+}
+
+.container {
+    display: flex;
+    margin-top: 70px;
+}
+
+/* Volet gauche */
+.left {
+    width: 30%;
+    height: calc(100vh - 120px);
+    position: fixed;
+    top: 70px;
+    left: 0;
+    background: white;
+    color: rgb(10, 10, 10);
+    text-align: center;
+    padding: 20px;
+}
+
+.left img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* Volet droit */
+.right {
+    margin-left: 30%;
+    width: 70%;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+section h1 {
+    margin-bottom: 15px;
+    color: #1e1e2f;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #00bcd4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #0097a7;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
